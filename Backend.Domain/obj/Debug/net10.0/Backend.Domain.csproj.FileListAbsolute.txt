@@ -1,0 +1,17 @@
+E:\Projeto\Soft\Backend\Backend.Domain\bin\Debug\net10.0\Backend.Domain.deps.json
+E:\Projeto\Soft\Backend\Backend.Domain\bin\Debug\net10.0\Backend.Domain.dll
+E:\Projeto\Soft\Backend\Backend.Domain\bin\Debug\net10.0\Backend.Domain.pdb
+E:\Projeto\Soft\Backend\Backend.Domain\obj\Debug\net10.0\Backend.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\Projeto\Soft\Backend\Backend.Domain\obj\Debug\net10.0\Backend.Domain.AssemblyInfoInputs.cache
+E:\Projeto\Soft\Backend\Backend.Domain\obj\Debug\net10.0\Backend.Domain.AssemblyInfo.cs
+E:\Projeto\Soft\Backend\Backend.Domain\obj\Debug\net10.0\Backend.Domain.csproj.CoreCompileInputs.cache
+E:\Projeto\Soft\Backend\Backend.Domain\obj\Debug\net10.0\Backend.Domain.dll
+E:\Projeto\Soft\Backend\Backend.Domain\obj\Debug\net10.0\refint\Backend.Domain.dll
+E:\Projeto\Soft\Backend\Backend.Domain\obj\Debug\net10.0\Backend.Domain.pdb
+E:\Projeto\Soft\Backend\Backend.Domain\obj\Debug\net10.0\ref\Backend.Domain.dll
+C:\Users\vitor\AppData\Local\Temp\alt-out\Debug\net10.0\Backend.Domain.deps.json
+C:\Users\vitor\AppData\Local\Temp\alt-out\Debug\net10.0\Backend.Domain.dll
+C:\Users\vitor\AppData\Local\Temp\alt-out\Debug\net10.0\Backend.Domain.pdb
+C:\Users\vitor\AppData\Local\Temp\alt-out2\Debug\net10.0\Backend.Domain.deps.json
+C:\Users\vitor\AppData\Local\Temp\alt-out2\Debug\net10.0\Backend.Domain.dll
+C:\Users\vitor\AppData\Local\Temp\alt-out2\Debug\net10.0\Backend.Domain.pdb

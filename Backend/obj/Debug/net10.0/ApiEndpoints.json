@@ -1,0 +1,38 @@
+[
+  {
+    "ContainingType": "Backend.Api.Controllers.ControllerTeste",
+    "Method": "Executar",
+    "RelativePath": "api/teste",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "CorrelacaoId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Origem",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Backend.Api.DTOs.Responses.TesteResponseDto",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  }
+]

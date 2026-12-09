@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="Backend/Backend.csproj" />
+  <Project Path="Backend.Application/Backend.Application.csproj" />
+  <Project Path="Backend.Composition/Backend.Composition.csproj" />
+  <Project Path="Backend.Domain/Backend.Domain.csproj" />
+  <Project Path="Backend.Infrastructure/Backend.Infrastructure.csproj" />
+  <Project Path="Backend.Shared/Backend.Shared.csproj" />
+  <Project Path="Backend.Tests/Backend.Tests.csproj" />
+</Solution>

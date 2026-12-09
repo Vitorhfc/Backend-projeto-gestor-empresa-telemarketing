@@ -1,0 +1,17 @@
+E:\Projeto\Soft\Backend\Backend.Shared\bin\Debug\net10.0\Backend.Shared.deps.json
+E:\Projeto\Soft\Backend\Backend.Shared\bin\Debug\net10.0\Backend.Shared.dll
+E:\Projeto\Soft\Backend\Backend.Shared\bin\Debug\net10.0\Backend.Shared.pdb
+E:\Projeto\Soft\Backend\Backend.Shared\obj\Debug\net10.0\Backend.Shared.GeneratedMSBuildEditorConfig.editorconfig
+E:\Projeto\Soft\Backend\Backend.Shared\obj\Debug\net10.0\Backend.Shared.AssemblyInfoInputs.cache
+E:\Projeto\Soft\Backend\Backend.Shared\obj\Debug\net10.0\Backend.Shared.AssemblyInfo.cs
+E:\Projeto\Soft\Backend\Backend.Shared\obj\Debug\net10.0\Backend.Shared.csproj.CoreCompileInputs.cache
+E:\Projeto\Soft\Backend\Backend.Shared\obj\Debug\net10.0\Backend.Shared.dll
+E:\Projeto\Soft\Backend\Backend.Shared\obj\Debug\net10.0\refint\Backend.Shared.dll
+E:\Projeto\Soft\Backend\Backend.Shared\obj\Debug\net10.0\Backend.Shared.pdb
+E:\Projeto\Soft\Backend\Backend.Shared\obj\Debug\net10.0\ref\Backend.Shared.dll
+C:\Users\vitor\AppData\Local\Temp\alt-out\Debug\net10.0\Backend.Shared.deps.json
+C:\Users\vitor\AppData\Local\Temp\alt-out\Debug\net10.0\Backend.Shared.dll
+C:\Users\vitor\AppData\Local\Temp\alt-out\Debug\net10.0\Backend.Shared.pdb
+C:\Users\vitor\AppData\Local\Temp\alt-out2\Debug\net10.0\Backend.Shared.deps.json
+C:\Users\vitor\AppData\Local\Temp\alt-out2\Debug\net10.0\Backend.Shared.dll
+C:\Users\vitor\AppData\Local\Temp\alt-out2\Debug\net10.0\Backend.Shared.pdb
